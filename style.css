@@ -1,0 +1,183 @@
+#card {
+    width: 200px;
+    height: 450px;
+    border: 1px solid gray;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+#yellowHeart {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    cursor: pointer;
+}
+
+#scales {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 40px;
+    right: 10px;
+    cursor: pointer;
+}
+
+#product {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin-top: 30px;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+#card h2 {
+    margin: 0;
+    padding: 0 5px;
+    font-size: 16px;
+    text-align: left;
+    line-height: 1.4;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.spacer {
+    flex: 1;
+}
+
+#buy-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+#buy-section h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#cart {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+
+#footer-card {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: left;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    color: green;
+}
+
+#footer-card2 {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: left;
+    gap: 8px;
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#footer-card p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#bonus {
+    margin: 0;
+    font-size: 12px;
+    color: gray;
+    font-weight: 600;
+}
+
+#sale {
+    position: absolute;
+    top: 5px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+#winter-sale {
+    position: absolute;
+    top: 210px;
+    left: 8px;
+    background-color: rgb(110, 110, 220);
+    color: white;
+    padding: 5px 10px;
+    font-size: 8px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 100px;
+}
+
+#bonus-icon {
+    width: 20px;
+    height: 20px;
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#footer-card img {
+    width: 40px;
+    height: 20px;
+}
+
+#card-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+body {
+    background-color: lightgray;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+@media screen and (max-width:767px) {
+    #card-group {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+}

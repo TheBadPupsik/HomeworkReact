@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script type="text/babel">
+
+
+        function Card1(props) {
+            return (
+                <div id="card">
+                    <img id="product" src={props.img} alt={props.name} />
+                    <img id="yellowHeart" src="./imgs/heart.png" alt="Избранное" />
+                    <img id="scales" src="./imgs/scales.png" alt="" />
+                    <p id="sale">Акція</p>
+                    <span id="winter-sale"><p>Зімний <br />роспродаж</p></span>
+                    <h2>{props.name}</h2>
+                    <div className="spacer"></div>
+                    <div id="buy-section">
+                        <h3>{props.price}₴</h3>
+                        <img id="cart" src="./imgs/cart.png" alt="cart" />
+                    </div>
+                    <div id="footer-card">
+                        <p>Безкоштовна доставка</p>
+                        <img id="smart" src="./imgs/smart.png" alt="Доставка" />
+
+                    </div>
+                    <div id="footer-card2">
+                        <span id="bonus-icon"><p>Б</p></span>
+                        <p id="bonus">+239 бонусных ₴</p>
+                    </div>
+                </div>
+            );
+        }
+
+        function CardGroup() {
+            return (
+                <div id="card-group">
+                    <Card1 name="The Last of Us: Part II Remastered для PS5" price="1000" img="./imgs/game1.webp" />
+                    <Card1 name="PS5 Grand Theft Auto V PS5" price="1200" img="./imgs/2.webp" />
+                    <Card1 name="Battlefield 6 для PS5" price="1540" img="./imgs/3.webp" />
+                    <Card1 name="Mafia: The Old Country" price="2300" img="./imgs/4.webp" />
+                    <Card1 name="PS5 God of War Ragnarok" price="2000" img="./imgs/5.webp" />
+                </div>
+            );
+        }
+
+                function CardGroup2() {
+            return (
+                <div id="card-group">
+                    <Card1 name="Гра The Last of Us Remastered для PS4" price="1000" img="./imgs/6.webp" />
+                    <Card1 name="Гра для PS4 Red Dead Redemption 2" price="1200" img="./imgs/7.webp" />
+                    <Card1 name="Гра Call of Duty: WWII для PS4 " price="1540" img="./imgs/8.webp" />
+                    <Card1 name="Гра PS4 Call of Duty: Black Ops 4" price="2300" img="./imgs/9.webp" />
+                    <Card1 name="Гра PS4 Call of Duty: Infinite Warfare " price="2000" img="./imgs/10.webp" />
+                </div>
+            );
+        }
+
+
+    </script>
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+
+        ReactDOM.createRoot(document.getElementById("root"))
+            .render(
+                <div>
+                    <CardGroup />
+                    <CardGroup2 />
+                </div>
+            );
+
+
+
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>
